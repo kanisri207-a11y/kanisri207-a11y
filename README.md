@@ -1,6 +1,4 @@
-# GitHub Profile README Template
 
-Copy the Markdown template below, paste it into your profile repository's README.md file, and replace the placeholder fields (such as [Your Name], [GitHubUsername], and URLs) with your own details.
 
 <h1 align="center">Hi , I'm Kanishka sri</h1>
 
@@ -40,7 +38,7 @@ wesome!" />
 <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
 </a>
 
-<a href="mailto:[Email Address]">
+<a href="mailto:[Email address]">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
 </a>
 </p>
